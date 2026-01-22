@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Journal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #FFF0C4;
+      color: #3E0703;
+    }
+
+    header {
+      background-color: #8C1007;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #660B05;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #FFF0C4;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .movie-card {
+      background-color: #FFF0C4;
+      border-left: 6px solid #8C1007;
+      margin-bottom: 20px;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .movie-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #3E0703;
+      color: white;
+      padding: 10px;
+      margin-top: 30px;
+    }
+
+    h2 {
+      color: #8C1007;
+    }
+
+    .rating {
+      color: gold;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎬 Movie Journal</h1>
+    <p>Catatan pribadi tentang film dan series yang sudah saya tonton</p>
+  </header>
+
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#diary">Diary Film</a>
+    <a href="#watchlist">Watchlist</a>
+    <a href="#kategori">Kategori</a>
+    <a href="#tentang">Tentang Saya</a>
+  </nav>
+
+  <section id="beranda" class="container">
+    <h2>Beranda</h2>
+    <p>Selamat datang di <b>Movie Journal</b> — tempat saya mencatat pengalaman menonton film dan series. Di sini kamu bisa menemukan ulasan pribadi, daftar tontonan, dan rekomendasi menarik!</p>
+  </section>
+
+  <section id="diary" class="container">
+    <h2>Diary Film</h2>
+
+    <div class="movie-card">
+      <h3>La La Land (2016)</h3>
+      <img src="https://upload.wikimedia.org/wikipedia/en/a/ab/La_La_Land_%28film%29.png" alt="Poster La La Land">
+      <p><b>Genre:</b> Romance, Drama, Musical</p>
+      <p><b>Ulasan:</b> Film ini penuh warna dan emosi — kisah cinta yang tidak sempurna namun indah. Musiknya menawan!</p>
+      <p class="rating">★★★★★</p>
+    </div>
+
+    <div class="movie-card">
+      <h3>Inception (2010)</h3>
+      <img src="https://upload.wikimedia.org/wikipedia/en/7/7f/Inception_ver3.jpg" alt="Poster Inception">
+      <p><b>Genre:</b> Action, Sci-Fi, Mystery</p>
+      <p><b>Ulasan:</b> Cerita yang kompleks tapi sangat memikat. Christopher Nolan benar-benar jenius!</p>
+      <p class="rating">★★★★☆</p>
+    </div>
+  </section>
+
+  <section id="watchlist" class="container">
+    <h2>Watchlist</h2>
+    <ul>
+      <li>Dune: Part Two (2024)</li>
+      <li>Oppenheimer (2023)</li>
+      <li>Past Lives (2023)</li>
+    </ul>
+  </section>
+
+  <section id="kategori" class="container">
+    <h2>Kategori / Genre</h2>
+    <p><b>Drama</b> – Kisah emosional yang menyentuh hati.</p>
+    <p><b>Action</b> – Film penuh aksi dan ketegangan.</p>
+    <p><b>Romance</b> – Cerita cinta dengan berbagai dinamika.</p>
+    <p><b>Horror</b> – Untuk kamu yang suka ketegangan dan misteri.</p>
+  </section>
+
+  <section id="tentang" class="container">
+    <h2>Tentang Saya</h2>
+    <p>Halo! Saya <b>Tiara Tri Lestari</b>, seorang pecinta film dan series. Saya membuat website ini untuk mendokumentasikan tontonan saya dan membagikan rekomendasi kepada siapa pun yang punya selera serupa.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Movie Journal by Tiara Tri Lestari | SMA Negeri 1 Subang</p>
+  </footer>
+</body>
+</html>
